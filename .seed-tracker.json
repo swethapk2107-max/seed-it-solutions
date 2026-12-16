@@ -39,8 +39,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.3-print-percent-symbols",
       "lastSolvedAt": "2026-12-16T17:20:31.171Z"
+    },
+    "Q0.4": {
+      "questionId": "Q0.4",
+      "title": "Print Literal Backslash",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.4-print-literal-backslash",
+      "lastSolvedAt": "2026-12-16T17:26:23.862Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T17:20:31.171Z"
+  "lastSynced": "2026-12-16T17:26:23.862Z"
 }
