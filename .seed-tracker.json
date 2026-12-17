@@ -52,8 +52,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.4-print-literal-backslash",
       "lastSolvedAt": "2026-12-16T17:26:27.581Z"
+    },
+    "Q0.20": {
+      "questionId": "Q0.20",
+      "title": "Print Newline Escape Literal",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.20-print-newline-escape-literal",
+      "lastSolvedAt": "2026-12-17T19:01:23.261Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T17:26:27.581Z"
+  "lastSynced": "2026-12-17T19:01:23.261Z"
 }
