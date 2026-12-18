@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-10%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-2-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-8-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-11%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-2-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-9-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 10 solutions
+- **JAVA**: 11 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.29 - Sort Three Integers](./Problems/Level-1/General/Q0.29-sort-three-integers) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.29-sort-three-integers) |
 | 2026-12-18 | [Q0.44 - Valid Triangle by Three Sides](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) |
 | 2026-12-18 | [Q0.35 - Check Divisibility by 3](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) |
 | 2026-12-18 | [Q0.28 - Maximum of Three Numbers using Ternary](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) |
@@ -28,7 +29,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (10 Problems)</b></summary>
+<summary><b>Level 1 (11 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · java
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · java
@@ -36,6 +37,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.4 — Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) `Beginner` · java
 - [Q0.20 — Print Newline Escape Literal](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) `Easy` · java
 - [Q0.28 — Maximum of Three Numbers using Ternary](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) `Easy` · java
+- [Q0.29 — Sort Three Integers](./Problems/Level-1/General/Q0.29-sort-three-integers) `Easy` · java
 - [Q0.32 — Odd or Even Parity Check](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) `Easy` · java
 - [Q0.35 — Check Divisibility by 3](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) `Easy` · java
 - [Q0.43 — Student Pass or Fail Status](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) `Easy` · java
