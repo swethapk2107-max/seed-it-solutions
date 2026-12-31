@@ -312,8 +312,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number",
       "lastSolvedAt": "2026-12-29T12:47:03.831Z"
+    },
+    "Q0.321": {
+      "questionId": "Q0.321",
+      "title": "Valid Anagram",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.321-valid-anagram",
+      "lastSolvedAt": "2026-12-31T03:20:27.716Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-29T12:47:03.831Z"
+  "lastSynced": "2026-12-31T03:20:27.716Z"
 }
